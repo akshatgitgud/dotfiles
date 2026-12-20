@@ -443,6 +443,8 @@ for _, cls in ipairs({
 	hl.window_rule({
 		match = { class = "^(" .. cls .. ")$" },
 		float = true,
+		opacity = "1 override",
+		max_size = "monitor_w*0.3 monitor_h*0.3",
 	})
 end
 
