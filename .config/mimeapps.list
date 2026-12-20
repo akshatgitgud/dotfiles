@@ -1,0 +1,6 @@
+[Default Applications]
+application/pdf=zen.desktop
+x-scheme-handler/discord=vesktop.desktop
+
+[Added Associations]
+application/pdf=zen.desktop;

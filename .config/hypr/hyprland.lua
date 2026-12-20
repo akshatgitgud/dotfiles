@@ -38,7 +38,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("mako")
 
 	-- Panel --
-	hl.exec_cmd("hyprpanel")
+	hl.exec_cmd("wayle panel start")
 
 	-- Clipse --
 	hl.exec_cmd("clipse -listen")
@@ -335,8 +335,8 @@ hl.bind("SUPER + L", hl.dsp.exec_cmd("hyprlock"))
 -- Logout
 hl.bind("SUPER + ESCAPE", hl.dsp.exec_cmd("wlogout"))
 
--- HyprPanel --
-hl.bind("CTRL + ESCAPE", hl.dsp.exec_cmd([[killall "gjs" || hyprpanel]]))
+-- Wayle --
+hl.bind("CTRL + ESCAPE", hl.dsp.exec_cmd([[pkill -x wayle || wayle panel start]]))
 
 -- Screenshots --
 local ss = "/home/monkey/screenshots"
